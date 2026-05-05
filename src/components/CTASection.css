@@ -1,0 +1,102 @@
+.cta2-section {
+  background: #fff;
+  padding: 100px 24px 120px;
+}
+
+.cta2-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-height: 260px;
+}
+
+.cta2-content {
+  max-width: 500px;
+  z-index: 1;
+}
+
+.cta2-title {
+  font-size: 52px;
+  font-weight: 800;
+  color: #1a1a2e;
+  line-height: 1.1;
+  margin-bottom: 12px;
+  letter-spacing: -1.5px;
+}
+
+.cta2-sub {
+  font-size: 15px;
+  color: #5b616e;
+  margin-bottom: 28px;
+}
+
+.cta2-form {
+  display: flex;
+  gap: 0;
+  border: 1px solid #e8eaf0;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 380px;
+}
+
+.cta2-email {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 11px 14px;
+  font-size: 14px;
+  color: #1a1a2e;
+  background: #fff;
+}
+
+.cta2-email::placeholder {
+  color: #adb2bd;
+}
+
+.cta2-btn {
+  text-decoration: none;
+  background: #1652f0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 22px;
+  white-space: nowrap;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.cta2-btn:hover {
+  background: #0f3fd4;
+}
+
+.cta2-coins {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.cta2-coin {
+  position: absolute;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  animation: coinFloat 4s ease-in-out infinite;
+}
+
+.cta2-coin:nth-child(2) { animation-delay: 0.6s; }
+.cta2-coin:nth-child(3) { animation-delay: 1.2s; }
+.cta2-coin:nth-child(4) { animation-delay: 1.8s; }
+.cta2-coin:nth-child(5) { animation-delay: 2.4s; }
+.cta2-coin:nth-child(6) { animation-delay: 0.3s; }
+.cta2-coin:nth-child(7) { animation-delay: 1s; }
+
+@keyframes coinFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}

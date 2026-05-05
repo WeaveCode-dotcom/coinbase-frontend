@@ -1,0 +1,453 @@
+.auth-page {
+  min-height: 100vh;
+  background: #0a0a0e;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Top bar ───────────────────────────────────────────── */
+.auth-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 28px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.auth-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.auth-close {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.7);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.auth-close:hover {
+  color: #fff;
+}
+
+/* ── Center body ───────────────────────────────────────── */
+.auth-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px 60px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 340px;
+}
+
+/* ── Title & subtitle ──────────────────────────────────── */
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+  line-height: 1.25;
+  letter-spacing: -0.3px;
+}
+
+.auth-subtitle {
+  font-size: 13.5px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 28px;
+  line-height: 1.55;
+}
+
+/* ── Form ──────────────────────────────────────────────── */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.auth-input {
+  width: 100%;
+  background: #13131a;
+  border: 1.5px solid #2a2a38;
+  border-radius: 10px;
+  padding: 13px 14px;
+  font-size: 14px;
+  color: #fff;
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.auth-input::placeholder {
+  color: rgba(255,255,255,0.3);
+}
+
+.auth-input:focus {
+  border-color: #3d5af1;
+  background: #13131a;
+}
+
+.auth-continue-btn {
+  width: 100%;
+  background: #3d5af1;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+  letter-spacing: 0.1px;
+}
+
+.auth-continue-btn:hover {
+  background: #2d4adf;
+}
+
+/* ── OR divider ────────────────────────────────────────── */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.auth-divider-line {
+  flex: 1;
+  height: 1px;
+  background: #2a2a38;
+}
+
+.auth-divider-text {
+  font-size: 11px;
+  color: rgba(255,255,255,0.35);
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+/* ── Social buttons ────────────────────────────────────── */
+.auth-social-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.auth-social-btn {
+  width: 100%;
+  background: #1c1c26;
+  border: 1px solid #2a2a38;
+  border-radius: 50px;
+  padding: 13px 20px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: background 0.2s, border-color 0.2s;
+  position: relative;
+}
+
+.auth-social-btn:hover {
+  background: #242433;
+  border-color: #3a3a50;
+}
+
+.auth-social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 20px;
+}
+
+/* ── Footer links ──────────────────────────────────────── */
+.auth-switch {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-switch-link {
+  color: #4d7fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.auth-switch-link:hover {
+  text-decoration: underline;
+}
+
+.auth-footnote {
+  font-size: 12px;
+  color: rgba(255,255,255,0.35);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.auth-footnote-link {
+  color: rgba(255,255,255,0.55);
+  text-decoration: underline;
+}
+
+.auth-footnote-link:hover {
+  color: rgba(255,255,255,0.8);
+}
+
+/* ── Account type page ─────────────────────────────────── */
+.account-type-card {
+  max-width: 360px;
+}
+
+.account-type-card .auth-title {
+  font-size: 26px;
+  margin-bottom: 28px;
+}
+
+.account-type-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-type-option {
+  width: 100%;
+  background: #13131a;
+  border: 1.5px solid #2a2a38;
+  border-radius: 14px;
+  padding: 18px 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.account-type-option:hover {
+  border-color: #3d5af1;
+  background: #161620;
+}
+
+.account-type-option.selected {
+  border-color: #3d5af1;
+  background: #16162a;
+}
+
+.account-type-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-type-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.account-type-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.account-type-desc {
+  font-size: 12.5px;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.5;
+}
+
+.account-type-arrow {
+  color: rgba(255,255,255,0.3);
+  flex-shrink: 0;
+}
+
+/* ── Error message ─────────────────────────────────────── */
+.auth-error {
+  background: rgba(246, 70, 93, 0.12);
+  border: 1px solid rgba(246, 70, 93, 0.35);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13.5px;
+  color: #f6465d;
+  margin-bottom: 16px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ── Button spinner ────────────────────────────────────── */
+.btn-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: auth-spin 0.7s linear infinite;
+  vertical-align: middle;
+}
+
+.btn-spinner.small {
+  width: 14px;
+  height: 14px;
+}
+
+@keyframes auth-spin { to { transform: rotate(360deg); } }
+
+/* ── Profile page ──────────────────────────────────────── */
+.profile-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3d5af1, #6b8fff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 auto 20px;
+}
+
+.profile-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.profile-email {
+  font-size: 13.5px;
+  color: rgba(255,255,255,0.45);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(61,90,241,0.18);
+  border: 1px solid rgba(61,90,241,0.4);
+  color: #6b8fff;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin: 0 auto 24px;
+  display: flex;
+  width: fit-content;
+}
+
+.profile-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border: 1.5px solid #2a2a38;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.profile-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #13131a;
+}
+
+.profile-info-row + .profile-info-row {
+  border-top: 1px solid #2a2a38;
+}
+
+.profile-info-label {
+  font-size: 13px;
+  color: rgba(255,255,255,0.45);
+}
+
+.profile-info-value {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-action-btn {
+  width: 100%;
+  background: #13131a;
+  border: 1.5px solid #2a2a38;
+  border-radius: 50px;
+  padding: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.profile-action-btn:hover {
+  background: #1c1c26;
+  border-color: #3a3a50;
+}
+
+.profile-logout-btn {
+  width: 100%;
+  background: rgba(246,70,93,0.12);
+  border: 1.5px solid rgba(246,70,93,0.35);
+  border-radius: 50px;
+  padding: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f6465d;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.profile-logout-btn:hover {
+  background: rgba(246,70,93,0.2);
+}

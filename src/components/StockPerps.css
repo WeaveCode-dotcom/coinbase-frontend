@@ -1,0 +1,85 @@
+.perps-section {
+  background: #0a0b0e;
+  padding: 72px 24px 40px;
+}
+
+.perps-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+
+.perps-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.ticker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 14px;
+}
+
+.ticker-item {
+  font-size: 22px;
+  font-weight: 800;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 1px;
+  padding: 6px 0;
+  transition: color 0.3s;
+}
+
+.ticker-glow {
+  color: #4d8eff;
+  text-shadow: 0 0 18px rgba(77, 142, 255, 0.7), 0 0 40px rgba(77, 142, 255, 0.3);
+}
+
+.perps-right {
+  flex: 1;
+  max-width: 480px;
+}
+
+.perps-title {
+  font-size: 34px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.perps-desc {
+  font-size: 14px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.perps-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #fff;
+  color: #0a0b0e;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 11px 24px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+  transition: opacity 0.2s;
+}
+
+.perps-btn:hover {
+  opacity: 0.88;
+}
+
+.perps-fine {
+  font-size: 10.5px;
+  color: rgba(255,255,255,0.3);
+  line-height: 1.6;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 20px;
+  max-width: 560px;
+}

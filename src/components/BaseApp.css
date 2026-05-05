@@ -1,0 +1,135 @@
+.base-section {
+  background: #fff;
+  padding: 80px 24px;
+}
+
+.base-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+
+.base-phone-wrap {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.base-phone {
+  width: 240px;
+  background: #0d1117;
+  border-radius: 32px;
+  box-shadow: 0 8px 48px rgba(0,0,0,0.18);
+  border: 6px solid #1a1a2e;
+  overflow: hidden;
+}
+
+.base-phone-screen {
+  display: flex;
+  flex-direction: column;
+}
+
+.base-map {
+  height: 160px;
+  overflow: hidden;
+}
+
+.base-map-bg {
+  width: 100%;
+  height: 100%;
+}
+
+.map-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.base-app-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #fff;
+  border-top: 1px solid #e8eaf0;
+}
+
+.base-app-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #1652f0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.base-app-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.base-app-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.base-app-sub {
+  font-size: 10px;
+  color: #8a919e;
+}
+
+.base-content {
+  flex: 1;
+  max-width: 440px;
+}
+
+.base-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #1652f0;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.base-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a2e;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: -0.4px;
+}
+
+.base-desc {
+  font-size: 14px;
+  color: #5b616e;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.base-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #1a1a2e;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 24px;
+  border-radius: 8px;
+  transition: opacity 0.2s;
+}
+
+.base-btn:hover {
+  opacity: 0.85;
+}

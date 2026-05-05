@@ -1,0 +1,576 @@
+/* ── Layout ─────────────────────────────────────────── */
+.cp-page {
+  background: #fff;
+  min-height: 100vh;
+}
+
+.cp-layout {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.cp-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.cp-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Header ─────────────────────────────────────────── */
+.cp-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.cp-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 6px;
+  letter-spacing: -0.5px;
+}
+
+.cp-subtitle {
+  font-size: 13px;
+  color: #5b616e;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cp-idx-pos {
+  color: #05b169;
+  font-weight: 600;
+}
+
+.cp-info-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: #8a919e;
+  padding: 0;
+  line-height: 1;
+}
+
+.cp-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cp-search-icon {
+  position: absolute;
+  left: 12px;
+  pointer-events: none;
+}
+
+.cp-search {
+  border: 1.5px solid #e8eaf0;
+  border-radius: 24px;
+  padding: 9px 16px 9px 36px;
+  font-size: 13.5px;
+  color: #1a1a2e;
+  outline: none;
+  width: 240px;
+  background: #f8f9fb;
+  transition: border-color 0.2s;
+}
+
+.cp-search::placeholder { color: #8a919e; }
+.cp-search:focus { border-color: #1652f0; background: #fff; }
+
+/* ── Sections ───────────────────────────────────────── */
+.cp-section {
+  margin-bottom: 36px;
+}
+
+.cp-section-title {
+  font-size: 19px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.cp-section-desc {
+  font-size: 13px;
+  color: #5b616e;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  max-width: 700px;
+}
+
+.cp-link {
+  color: #1652f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+.cp-link:hover { text-decoration: underline; }
+
+/* ── Market stat cards ──────────────────────────────── */
+.cp-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.cp-stat-card {
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  padding: 14px 14px 10px;
+  background: #fff;
+}
+
+.cp-stat-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 6px;
+}
+
+.cp-stat-label {
+  font-size: 11px;
+  color: #8a919e;
+  font-weight: 500;
+}
+
+.cp-stat-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.cp-stat-change {
+  font-size: 12px;
+  font-weight: 600;
+}
+.cp-stat-change.pos { color: #05b169; }
+.cp-stat-change.neg { color: #f6465d; }
+
+.cp-stat-chart {
+  height: 48px;
+  overflow: hidden;
+}
+
+/* ── Filters ────────────────────────────────────────── */
+.cp-filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.cp-filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f5f7fa;
+  border: 1px solid #e8eaf0;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a2e;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.cp-filter-btn:hover { background: #edf0f4; }
+
+.cp-caret {
+  font-size: 10px;
+  color: #8a919e;
+}
+
+/* ── Table ──────────────────────────────────────────── */
+.cp-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+}
+
+.cp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.cp-table thead tr {
+  border-bottom: 1px solid #e8eaf0;
+}
+
+.cp-table th {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #8a919e;
+  white-space: nowrap;
+  background: #fff;
+}
+
+.cp-table th:first-child { padding-right: 0; width: 32px; }
+.th-sort { color: #c8cdd6; margin-left: 3px; }
+.th-blue { color: #1652f0; }
+
+.cp-row {
+  border-bottom: 1px solid #f5f6f8;
+  transition: background 0.12s;
+  cursor: pointer;
+}
+.cp-row:last-child { border-bottom: none; }
+.cp-row:hover { background: #f8f9fb; }
+
+.cp-table td {
+  padding: 13px 14px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.cp-table td:first-child { padding-right: 0; }
+
+/* Star */
+.cp-star {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: #c8cdd6;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.15s;
+  line-height: 1;
+}
+.cp-star.starred { color: #f3ba2f; }
+.cp-star:hover { color: #f3ba2f; }
+
+/* Asset cell */
+.cp-asset {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cp-coin-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cp-asset-names {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.cp-asset-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.cp-asset-ticker {
+  font-size: 11.5px;
+  color: #8a919e;
+}
+
+.cp-earn {
+  color: #05b169;
+  font-size: 10.5px;
+}
+
+/* Data cells */
+.cp-price  { font-weight: 600; color: #1a1a2e; }
+.cp-mktcap { color: #1a1a2e; }
+.cp-volume { color: #5b616e; }
+
+.cp-change {
+  font-weight: 600;
+  font-size: 13px;
+}
+.cp-change.pos { color: #05b169; }
+.cp-change.neg { color: #f6465d; }
+
+.cp-trade-btn {
+  background: #1652f0;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 7px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.cp-trade-btn:hover { background: #0f3fd4; }
+
+.spark-svg { display: block; }
+
+/* ── CTA Banner ─────────────────────────────────────── */
+.cp-cta-banner {
+  background: #1652f0;
+  border-radius: 16px;
+  padding: 36px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  overflow: hidden;
+  position: relative;
+}
+
+.cp-cta-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.35;
+  margin-bottom: 20px;
+  max-width: 380px;
+}
+
+.cp-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  color: #1652f0;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.cp-cta-btn:hover { opacity: 0.9; }
+
+.cp-cta-art {
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+/* ── Sidebar cards ──────────────────────────────────── */
+.cp-sidebar-card {
+  background: #fff;
+  border: 1px solid #e8eaf0;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+/* Get started */
+.cp-get-started {
+  background: #1652f0;
+  border-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 16px;
+}
+
+.cp-gs-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cp-gs-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cp-gs-sub {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 10px;
+}
+
+.cp-gs-btn {
+  background: #fff;
+  color: #1652f0;
+  border: none;
+  border-radius: 20px;
+  padding: 7px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  width: fit-content;
+  transition: opacity 0.2s;
+}
+.cp-gs-btn:hover { opacity: 0.9; }
+
+.cp-gs-art {
+  flex-shrink: 0;
+}
+
+/* Card headers */
+.cp-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  gap: 8px;
+}
+
+.cp-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 2px;
+}
+
+.cp-card-sub {
+  font-size: 11.5px;
+  color: #8a919e;
+}
+
+.cp-card-nav {
+  display: flex;
+  gap: 4px;
+}
+
+.cp-nav-btn {
+  background: #f5f7fa;
+  border: 1px solid #e8eaf0;
+  border-radius: 6px;
+  width: 26px;
+  height: 26px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #5b616e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+.cp-nav-btn:hover { background: #edf0f4; }
+
+/* Top Movers */
+.cp-movers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.cp-mover-card {
+  background: #f8f9fb;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cp-mover-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.cp-mover-ticker {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.cp-mover-change {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.cp-mover-change.pos { color: #05b169; }
+.cp-mover-change.neg { color: #f6465d; }
+
+.cp-mover-price {
+  font-size: 11px;
+  color: #8a919e;
+}
+
+/* New on Coinbase */
+.cp-new-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.cp-new-card {
+  background: #f8f9fb;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cp-new-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2px;
+}
+
+.cp-new-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.cp-new-added {
+  font-size: 11px;
+  color: #8a919e;
+}
+
+/* ── Responsive ─────────────────────────────────────── */
+@media (max-width: 900px) {
+  .cp-layout {
+    flex-direction: column;
+  }
+  .cp-sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .cp-sidebar-card {
+    flex: 1;
+    min-width: 240px;
+  }
+  .cp-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cp-header {
+    flex-direction: column;
+  }
+  .cp-search { width: 100%; }
+}

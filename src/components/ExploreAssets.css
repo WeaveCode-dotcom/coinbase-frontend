@@ -1,0 +1,154 @@
+.explore-section {
+  background: #f5f7fa;
+  padding: 80px 24px;
+}
+
+.explore-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+
+.explore-left {
+  flex: 1;
+  max-width: 400px;
+}
+
+.explore-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a2e;
+  line-height: 1.2;
+  margin-bottom: 14px;
+  letter-spacing: -0.4px;
+}
+
+.explore-sub {
+  font-size: 14px;
+  color: #5b616e;
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+.explore-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #1a1a2e;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 8px;
+  transition: opacity 0.2s;
+}
+
+.explore-btn:hover {
+  opacity: 0.85;
+}
+
+.explore-right {
+  flex: 1.2;
+}
+
+.assets-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 28px rgba(0,0,0,0.07);
+  overflow: hidden;
+}
+
+.assets-tabs {
+  display: flex;
+  border-bottom: 1px solid #e8eaf0;
+  padding: 0 4px;
+}
+
+.assets-tab {
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #8a919e;
+  padding: 14px 16px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+  margin-bottom: -1px;
+}
+
+.assets-tab.active {
+  color: #1a1a2e;
+  font-weight: 700;
+  border-bottom-color: #1652f0;
+}
+
+.assets-list {
+  padding: 8px 0;
+}
+
+.asset-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  transition: background 0.15s;
+  cursor: pointer;
+}
+
+.asset-row:hover {
+  background: #f8f9fb;
+}
+
+.asset-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.asset-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.asset-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.asset-ticker {
+  font-size: 11.5px;
+  color: #8a919e;
+}
+
+.asset-price-col {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.asset-price {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.asset-change {
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+.asset-change.pos { color: #05b169; }
+.asset-change.neg { color: #f6465d; }

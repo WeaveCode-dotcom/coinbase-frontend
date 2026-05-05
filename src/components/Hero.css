@@ -1,0 +1,91 @@
+.hero-section {
+  background: #fff;
+  padding: 60px 24px 80px;
+}
+
+.hero-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 64px;
+}
+
+.hero-visual {
+  flex: 1.1;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 440px;
+}
+
+.hero-title {
+  font-size: 46px;
+  font-weight: 800;
+  color: #1a1a2e;
+  line-height: 1.12;
+  margin-bottom: 16px;
+  letter-spacing: -1.2px;
+}
+
+.hero-subtitle {
+  font-size: 15px;
+  color: #5b616e;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.hero-form {
+  display: flex;
+  gap: 0;
+  border: 1px solid #e8eaf0;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 380px;
+}
+
+.hero-email {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 11px 14px;
+  font-size: 14px;
+  color: #1a1a2e;
+  background: #fff;
+}
+
+.hero-email::placeholder {
+  color: #adb2bd;
+}
+
+.hero-signup-btn {
+  text-decoration: none;
+  background: #1652f0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 20px;
+  white-space: nowrap;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.hero-signup-btn:hover {
+  background: #0f3fd4;
+}
+
+@media (max-width: 900px) {
+  .hero-container {
+    flex-direction: column;
+  }
+  .hero-content {
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 36px;
+  }
+}
